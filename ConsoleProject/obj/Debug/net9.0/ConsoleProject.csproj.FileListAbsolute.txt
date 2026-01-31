@@ -1,0 +1,14 @@
+C:\code-prueba\tarea4\ConsoleProject\bin\Debug\net9.0\ConsoleProject.exe
+C:\code-prueba\tarea4\ConsoleProject\bin\Debug\net9.0\ConsoleProject.deps.json
+C:\code-prueba\tarea4\ConsoleProject\bin\Debug\net9.0\ConsoleProject.runtimeconfig.json
+C:\code-prueba\tarea4\ConsoleProject\bin\Debug\net9.0\ConsoleProject.dll
+C:\code-prueba\tarea4\ConsoleProject\bin\Debug\net9.0\ConsoleProject.pdb
+C:\code-prueba\tarea4\ConsoleProject\obj\Debug\net9.0\ConsoleProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\code-prueba\tarea4\ConsoleProject\obj\Debug\net9.0\ConsoleProject.AssemblyInfoInputs.cache
+C:\code-prueba\tarea4\ConsoleProject\obj\Debug\net9.0\ConsoleProject.AssemblyInfo.cs
+C:\code-prueba\tarea4\ConsoleProject\obj\Debug\net9.0\ConsoleProject.csproj.CoreCompileInputs.cache
+C:\code-prueba\tarea4\ConsoleProject\obj\Debug\net9.0\ConsoleProject.dll
+C:\code-prueba\tarea4\ConsoleProject\obj\Debug\net9.0\refint\ConsoleProject.dll
+C:\code-prueba\tarea4\ConsoleProject\obj\Debug\net9.0\ConsoleProject.pdb
+C:\code-prueba\tarea4\ConsoleProject\obj\Debug\net9.0\ConsoleProject.genruntimeconfig.cache
+C:\code-prueba\tarea4\ConsoleProject\obj\Debug\net9.0\ref\ConsoleProject.dll
